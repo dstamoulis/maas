@@ -13,6 +13,7 @@ debug/
 debug/*
 yosys_runs/
 yosys_runs/*
+**.sh
 **.v
 **.ys
 **.v.txt
@@ -24,8 +25,22 @@ verithoughts/skywater-pdk/
 verithoughts/skywater-pdk/*
 verithoughts/parser.out
 verithoughts/parsetab.py
+skywater-pdk/
+skywater-pdk/*
+parser.out
+parsetab.py
 scp_server.sh
 backup_server.sh
+
+nyu_repo_oldscripts/
+nyu_repo_oldscripts/*
+init_scripts/
+init_scripts/*
+wip_scripts/
+wip_scripts/*
+
+!yosys_synth/tribuff_map.v
+!yosys_synth/latch_map.v
 
 !verithoughts/yosys_synth/tribuff_map.v
 !verithoughts/yosys_synth/latch_map.v
